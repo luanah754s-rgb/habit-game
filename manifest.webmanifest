@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Level — Hábitos Gamificados",
+  "short_name": "Level",
+  "description": "Crie bons hábitos, acompanhe seu progresso e avance de nível.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f8f5",
+  "theme_color": "#2f6753",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
